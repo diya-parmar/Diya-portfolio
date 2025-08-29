@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diya Parmar • Portfolio</title>
+  <meta name="description" content="Portfolio of Diya Parmar – Developer (Full-Stack / Java / Data Analytics)">
+  <meta name="color-scheme" content="dark">
+  <style>
+    :root{
+      --bg:#0d0d0f;          /* dark background */
+      --panel:#16161a;       /* card background */
+      --text:#e4e4e7;        /* text */
+      --muted:#9ca3af;       /* secondary text */
+      --brand:#14f4ff;       /* neon cyan */
+      --brand-2:#c084fc;     /* neon purple */
+      --ring:rgba(20,244,255,.35);
+      --shadow:0 6px 16px rgba(0,0,0,.5);
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 'Poppins','Roboto',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif}
+    a{color:inherit}
+    .container{max-width:1100px;margin:auto;padding:28px}
+    header{position:sticky;top:0;background:rgba(13,13,15,.95);backdrop-filter:blur(10px);border-bottom:1px solid #222;z-index:10;box-shadow:var(--shadow)}
+    .nav{display:flex;gap:18px;align-items:center;justify-content:space-between}
+    .nav a{padding:10px 14px;border-radius:12px;text-decoration:none;color:var(--muted);transition:.3s;font-weight:500;font-family:'Roboto',sans-serif}
+    .nav a:hover{background:#1f1f25;color:var(--brand)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px;font-size:20px;color:var(--brand);font-family:'Poppins',sans-serif}
+    .brand .dot{width:12px;height:12px;border-radius:50%;background:radial-gradient( 50% 50% at 50% 40%, var(--brand-2), var(--brand) );box-shadow:0 0 8px var(--brand)}
+    .btn{display:inline-flex;gap:8px;align-items:center;border:1px solid #333;padding:10px 16px;border-radius:12px;text-decoration:none;transition:.3s;font-weight:500;font-family:'Poppins',sans-serif}
+    .btn:hover{background:#1f1f25;color:var(--brand);border-color:var(--brand);transform:translateY(-2px)}
+    .btn.primary{background:linear-gradient(135deg, var(--brand), var(--brand-2));color:black;border:none;font-weight:600;box-shadow:0 0 12px var(--brand)}
+    .grid{display:grid;gap:22px}
+    @media(min-width:900px){
+      .hero{grid-template-columns:1.2fr .8fr;align-items:center}
+    }
+    section{scroll-margin-top:90px}
+    .card{background:var(--panel);border:1px solid #222;border-radius:16px;padding:26px;box-shadow:var(--shadow);transition:.3s;font-family:'Roboto',sans-serif}
+    .card:hover{transform:translateY(-3px);border-color:var(--brand)}
+    h1{font-size:clamp(28px,4vw,48px);line-height:1.15;margin:0 0 8px 0;color:var(--brand);font-family:'Poppins',sans-serif}
+    h2{font-size:clamp(20px,3vw,28px);margin:0 0 12px 0;color:var(--brand-2);font-family:'Poppins',sans-serif}
+    h3{font-size:18px;margin:0;font-family:'Poppins',sans-serif}
+    p{margin:0 0 12px 0}
+    .muted{color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{padding:6px 12px;border-radius:999px;background:#1f1f25;color:var(--brand);font-size:13px;font-weight:500;border:1px solid #333;font-family:'Roboto',sans-serif}
+    .kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .kpi .pill{background:#1f1f25;border-radius:12px;padding:14px;box-shadow:inset 0 0 10px rgba(20,244,255,.15)}
+    .list{display:grid;gap:14px}
+    .list-item{display:grid;gap:6px;padding:16px;border-radius:12px;border:1px solid #222;background:#141417;transition:.3s;font-family:'Roboto',sans-serif}
+    .list-item:hover{border-color:var(--brand)}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    footer{border-top:1px dashed #333;margin-top:28px;padding-top:18px;color:var(--muted);text-align:center;font-family:'Roboto',sans-serif}
+    .u{background:none}
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span> <span>Diya Parmar</span></div>
+      <nav class="row">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container grid hero" style="margin-top:18px">
+    <section class="card">
+      <h1>Hi, I’m Diya Parmar 👋</h1>
+      <p class="muted">Developer focused on learning fast, solving problems, and collaborating to ship high-quality work.</p>
+      <div class="row" style="margin:14px 0 8px 0">
+        <a class="btn primary" href="https://www.linkedin.com/in/diya-parmar-501a15280/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/diya-parmar" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn" href="diya.pdf" download>Download Résumé</a>
+      </div>
+      <div class="kpi" style="margin-top:10px">
+        <div class="pill"><strong>IT B.Tech (2022–2026)</strong><br><span class="muted">Parul University</span></div>
+        <div class="pill"><strong>CGPA: 7.48</strong><br><span class="muted">as of 2025</span></div>
+      </div>
+    </section>
+
+    <aside class="card">
+      <h2>Quick Info</h2>
+      <div class="list">
+        <div class="list-item"><strong>Location</strong><div class="muted">Ankleshwar, Gujarat</div></div>
+        <div class="list-item"><strong>Email</strong><div><a href="mailto:diyanparmar18@gmail.com">diyanparmar18@gmail.com</a></div></div>
+        <div class="list-item"><strong>Phone</strong><div class="muted">+91 90235 95227</div></div>
+        <div class="list-item"><strong>Interests</strong><div class="muted">Full-Stack Dev, Java, QA, Data Analytics</div></div>
+      </div>
+    </aside>
+  </main>
+
+  <section id="about" class="container card">
+    <h2>About</h2>
+    <p>I enjoy building useful software, learning from teammates, and taking ownership to deliver on time. I’m curious about modern web stacks and security, and I love turning ideas into clean, reliable features.</p>
+  </section>
+
+  <section id="skills" class="container card">
+    <h2>Skills</h2>
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Java</span>
+      <span class="tag">Python</span>
+      <span class="tag">SQL</span>
+      <span class="tag">MongoDB</span>
+      <span class="tag">Git & GitHub</span>
+      <span class="tag">Figma</span>
+    </div>
+  </section>
+
+  <section id="projects" class="container card">
+    <h2>Projects</h2>
+    <div class="list">
+      <div class="list-item">
+        <div class="row" style="align-items:baseline;justify-content:space-between">
+          <h3>Smart Ransomware Protection System</h3>
+          <span class="muted">Apr 2025 – Present</span>
+        </div>
+        <p>Security tool that monitors system behavior to catch signs of ransomware (e.g., sudden mass file encryption), then alerts the user, isolates affected files, halts malicious processes, and helps restore safe backups.</p>
+        <div class="tags"><span class="tag">Security</span><span class="tag">Monitoring</span><span class="tag">Automation</span></div>
+      </div>
+
+      <div class="list-item">
+        <div class="row" style="align-items:baseline;justify-content:space-between">
+          <h3>Health Recognition System</h3>
+          <span class="muted">Feb 2025</span>
+        </div>
+        <p>Assistant that analyzes user inputs (symptoms/sensor data) with rules/ML hints to recognize potential health conditions and nudge timely action with simple recommendations.</p>
+        <div class="tags"><span class="tag">Data</span><span class="tag">Rules/ML</span><span class="tag">UX</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="container card">
+    <h2>Experience</h2>
+    <div class="list">
+      <div class="list-item">
+        <div class="row" style="align-items:baseline;justify-content:space-between">
+          <h3>Java Programming – Virtual Internship</h3>
+          <span class="muted">May 2025 – Jun 2025</span>
+        </div>
+        <p>Worked through hands-on projects to sharpen Java fundamentals and real-world problem solving.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="container card">
+    <h2>Education</h2>
+    <div class="list">
+      <div class="list-item">
+        <h3>B.Tech – Information Technology</h3>
+        <div class="muted">Parul University, Vadodara • 2022 – 2026 • CGPA 7.48</div>
+      </div>
+      <div class="list-item">
+        <h3>HSC – Science (A Group)</h3>
+        <div class="muted">S.V.E.M. School, Ankleshwar • 2021 – 2022 • 65.2%</div>
+      </div>
+      <div class="list-item">
+        <h3>SSC</h3>
+        <div class="muted">S.V.E.M. School, Ankleshwar • 2019 – 2020 • 86.16%</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs" class="container card">
+    <h2>Achievements & Certificates</h2>
+    <ul>
+      <li>Java Programming – Virtual Internship (Jul 2025)</li>
+      <li>Introduction to Data Analytics (Feb 2025)</li>
+      <li>Complete Git Training (Dec 2024)</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="container card">
+    <h2>Contact</h2>
+    <p>Let’s build something! Reach me at <a href="mailto:diyanparmar18@gmail.com">diyanparmar18@gmail.com</a> or on <a href="https://www.linkedin.com/in/diya-parmar-501a15280/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+    <div class="row" style="margin-top:12px">
+      <a class="btn" href="mailto:diyanparmar18@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/diya-parmar" target="_blank" rel="noreferrer">View GitHub</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <footer>
+      <div>© <span id="y"></span> Diya Parmar • Last updated 29 Aug 2025</div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
